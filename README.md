@@ -1,7 +1,7 @@
 # Three.js from prompt photos
 
-For each prompt photo the newest supported model writes the opening draft through the competition witness. Gated rounds
-keep only changes that bring the renders closer to the photo, and the result follows the photo's camera height.
+For each prompt photo the newest supported model writes the opening draft and several full rewrites; gated patch rounds
+then refine the details against the photo, and the result follows the photo's camera height.
 When the photo shows a low object from above, the chosen module is pitched toward the camera before it is handed back
 (renders only, no model calls; `miner404/tilt.py`).
 
